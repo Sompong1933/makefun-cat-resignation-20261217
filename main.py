@@ -8,6 +8,12 @@ sunbeam, and 6 a.m. yowling treated as unpaid overtime.
 import os
 import pathlib
 
+# The joke works in three beats, each one a workplace grievance
+# translated into cat: the vacuum is the hated coworker who got
+# promoted, the sunbeam is the corner office that got taken away,
+# and the dawn yowling is the unpaid shift nobody ever approved.
+# "Dear Human" keeps the memo formal, which makes the pettiness
+# land harder than any amount of hissing would.
 ENTRY = (
     "Dear Human, I resign: you promoted the vacuum, demoted my "
     "sunbeam, and scheduled my 6 a.m. yowling without ever approving overtime."
